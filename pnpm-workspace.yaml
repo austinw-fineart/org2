@@ -1,0 +1,26 @@
+packages:
+  - '**'
+
+autoInstallPeers: false
+
+ignoredBuiltDependencies:
+  - '@parcel/watcher'
+  - '@swc/core'
+  - cypress
+  - esbuild
+  - lmdb
+  - msgpackr-extract
+  - nx
+  - unrs-resolver
+
+peerDependencyRules:
+  allowAny:
+    - nx
+  ignoreMissing:
+    - react
+    - react-dom
+    - react-refresh
+
+strictDepBuilds: true
+
+strictPeerDependencies: true
